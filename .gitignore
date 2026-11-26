@@ -1,0 +1,82 @@
+## Build results
+[Dd]ebug/
+[Dd]ebugPublic/
+[Rr]elease/
+[Rr]eleases/
+x64/
+x86/
+[Aa][Rr][Mm]/
+[Aa][Rr][Mm]64/
+bld/
+[Bb]in/
+[Oo]bj/
+[Oo]ut/
+msbuild.log
+msbuild.path
+msbuild.binlog
+*.appx
+*.appxbundle
+*.cab
+*.msi
+*.msix
+*.msixbundle
+*.msm
+*.msp
+*.pdb
+*.pri
+*.pri.xml
+*.app.config
+
+## Visual Studio / Rider / VS Code cache & user files
+.vs/
+.vscode/
+.idea/
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+*.userprefs
+*.ncrunch*
+*.local.testsettings
+*.testsettings
+
+## .NET / NuGet
+[Pp]ackages/
+*.nupkg
+*.snupkg
+project.lock.json
+project.assets.json
+*.csproj.nuget.props
+*.csproj.nuget.targets
+*.g.cs
+*.g.i.cs
+
+## SQL Server / LocalDB files (hindari commit file DB lokal berat atau kredensial)
+*.mdf
+*.ldf
+*.ndf
+*.bak
+*.dacpac
+*.publish.xml
+*.jfm
+
+## Konfigurasi sensitif lokal (mis. AppSettings.Local.json / secrets)
+*.Local.config
+*.Local.json
+*secret*
+*Secret*
+
+## File sementara OS & Office
+.DS_Store
+.DS_Store?
+._*
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+~$*
+
+## Hasil ekspor laporan lokal (CSV/Excel uji coba)
+/exports/
+/temp/
+*.tmp
+*.log
