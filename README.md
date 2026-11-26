@@ -7,9 +7,9 @@ Aplikasi desktop berbasis **C# Windows Forms** untuk mencatat dan membagikan pro
 | Atribut | Keterangan |
 | :--- | :--- |
 | **Tugas** | Pemrograman Lanjut (C# Windows Forms) |
-| **Kelas** | [Isi kelas] |
-| **Dosen** | [Isi nama dosen] |
-| **Kelompok** | [Isi nama/nomor kelompok] |
+| **Kelas** | IF05 |
+| **Dosen** | Yudha Riwanto, M.Kom |
+| **Kelompok** | Kelompok 6 |
 | **Tahap** | UTS (ERD, desain UI, dan front end) |
 
 ---
